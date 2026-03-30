@@ -1,4 +1,4 @@
-# 📈 Market Regime Detection — Gaussian HMM on Nifty 50
+#  Market Regime Detection — Gaussian HMM on Nifty 50
 
 Detect hidden market regimes (**Bull / Bear / Sideways**) in the Nifty 50 index
 using a **Gaussian Hidden Markov Model built from scratch** with NumPy and SciPy —
@@ -15,18 +15,18 @@ analytics on 28 years of real Nifty 50 data (1995–2023).
 
 | Regime | % of Days | Mean Daily Return | Volatility | Avg Duration |
 |---|---|---|---|---|
-| 🔴 Bear / Crisis | ~15% | −0.143% | 2.86% | 12 days |
-| 🟡 Sideways / Transition | ~43% | +0.046% | 1.29% | 14 days |
-| 🟢 Bull / Rally | ~42% | +0.110% | 0.70% | 22 days |
+|  Bear / Crisis | ~15% | −0.143% | 2.86% | 12 days |
+|  Sideways / Transition | ~43% | +0.046% | 1.29% | 14 days |
+|  Bull / Rally | ~42% | +0.110% | 0.70% | 22 days |
 
 ### Strategy Benchmark (Rs 1,00,000 invested in 1996)
 
 | Strategy | CAGR | Sharpe | Max Drawdown | Rs 1L → Final Value |
 |---|---|---|---|---|
-| 🔵 **HMM Strategy** | **11.75%** | **0.994** | **−17.9%** | **Rs 18.7L** |
-| 🟢 Buy & Hold | 12.57% | 0.506 | −59.9% | Rs 22.7L |
-| 🟡 MA Crossover | 8.78% | 0.511 | −44.0% | Rs 9.2L |
-| 🟣 RSI Mean-Revert | 1.54% | 0.087 | −50.3% | Rs 1.5L |
+|  **HMM Strategy** | **11.75%** | **0.994** | **−17.9%** | **Rs 18.7L** |
+|  Buy & Hold | 12.57% | 0.506 | −59.9% | Rs 22.7L |
+|  MA Crossover | 8.78% | 0.511 | −44.0% | Rs 9.2L |
+|  RSI Mean-Revert | 1.54% | 0.087 | −50.3% | Rs 1.5L |
 
 > **Key insight:** HMM nearly matches Buy & Hold in raw returns (11.75% vs 12.57% CAGR)
 > but with dramatically better risk — **Sharpe 0.994 vs 0.506** and max drawdown of only
@@ -42,7 +42,7 @@ analytics on 28 years of real Nifty 50 data (1995–2023).
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 nifty-hmm-regime-detection/
@@ -69,7 +69,7 @@ nifty-hmm-regime-detection/
 
 ---
 
-## 🚀 Quickstart
+##  Quickstart
 
 ### Step 1 — Clone
 ```bash
@@ -91,7 +91,7 @@ All 6 figures and the labelled CSV are saved to `outputs/`.
 
 ---
 
-## 🧠 Implementation Details
+##  Implementation Details
 
 ### Gaussian HMM (from scratch)
 - **No `hmmlearn`** — entirely custom NumPy/SciPy implementation
@@ -118,7 +118,7 @@ All 6 figures and the labelled CSV are saved to `outputs/`.
 
 ---
 
-## 📊 Generated Figures
+##  Generated Figures
 
 | Figure | Contents |
 |---|---|
@@ -131,7 +131,7 @@ All 6 figures and the labelled CSV are saved to `outputs/`.
 
 ---
 
-## 📦 Requirements
+##  Requirements
 
 ```
 numpy>=1.24
@@ -142,6 +142,6 @@ matplotlib>=3.7
 
 ---
 
-## 📄 License
+##  License
 
 MIT
