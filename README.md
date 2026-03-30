@@ -9,7 +9,7 @@ analytics on 28 years of real Nifty 50 data (1995–2023).
 
 ---
 
-## 📊 Results at a Glance
+##  Results at a Glance
 
 ### Detected Regimes (K = 3)
 
