@@ -1,11 +1,21 @@
-#  Market Regime Detection — Gaussian HMM on Nifty 50
+#  Market Regime Detection using Gaussian HMM (Nifty 50)
 
-Detect hidden market regimes (**Bull / Bear / Sideways**) in the Nifty 50 index
-using a **Gaussian Hidden Markov Model built from scratch** with NumPy and SciPy —
-no `hmmlearn` required.
+Detect hidden market regimes — **Bull, Bear, and Sideways** — in the Nifty 50 index using a **Gaussian Hidden Markov Model implemented from scratch** with NumPy and SciPy (no hmmlearn).
 
-Includes full trading strategy backtests, profit benchmarks, and deep financial
-analytics on 28 years of real Nifty 50 data (1995–2023).
+Built on **28 years of real market data (1995–2023)**, this project goes beyond modeling:
+
+-  Regime classification with probabilistic inference  
+-  Strategy backtesting across different market phases  
+-  Performance comparison vs Buy & Hold  
+-  Equity curves, regime overlays, and analytics  
+
+ Includes a **one-click execution pipeline** that:
+- sets up the environment  
+- trains the model  
+- generates all visualizations  
+- pushes results to GitHub  
+
+Perfect for **quantitative finance, algorithmic trading, and ML in markets**.
 
 ---
 
